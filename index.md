@@ -200,7 +200,7 @@ The artworks in this collection have been generously donated to this fundraising
 
 <h2 style="text-align: center;">Matthew Collings</h2>
 <div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/A45CC7EB-B712-45B6-8A0B-C2AA187CB07D 2.JPG"></div>
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/MatthewCollings.png"></div>
 
 ---
 
