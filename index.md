@@ -111,7 +111,6 @@ The artworks in this collection have been generously donated to this fundraising
 
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/5897e0_4e8dca2df8ee4a51891394489cdf0b09mv2-scaled.jpg"></div>
-</div>
 
 ---
 <h2 style="text-align: center;">SkinDeep</h2>
