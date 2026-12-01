@@ -54,7 +54,7 @@ The artworks in this collection have been generously donated to this fundraising
     .carousel-container {
         display: flex;
         transition: transform 0.5s ease-in-out;
-        width: 100%; /* 540px * 15 images */
+        width: 100%; /* 540px * 16 images */
     }
 
     .carousel-slide {
