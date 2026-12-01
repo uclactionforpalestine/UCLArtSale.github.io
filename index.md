@@ -120,7 +120,7 @@ The artworks in this collection have been generously donated to this fundraising
     <div class="carousel-container">
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/2BDF8940-1ABB-421F-9A71-097AA4D44990.JPG" alt="Slide 1"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/1AC77A30-09DC-40F1-831E-91DA95500E73.JPG" alt="Slide 2"></div>
-        <div class="carousel-slide"><img src="[http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2651 - Ali Jaffar.jpeg](http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/9F4D9FA2-39D5-43FB-83EA-5A5E479142C2.JPG)" alt="Slide 3"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/9F4D9FA2-39D5-43FB-83EA-5A5E479142C2.JPG" alt="Slide 3"></div>
             </div>
     <button class="next" onclick="moveSlide(1)">❯</button>
 </div>
@@ -190,14 +190,14 @@ The artworks in this collection have been generously donated to this fundraising
 <h2 style="text-align: center;">Ruan Murphy</h2>
 
 <div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2799.JPG"></div>
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2799.jpg"></div>
 </div>
 ---
 
 <h2 style="text-align: center;">Peckham Keffiyeh</h2>
 
 <div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2764.jpg"></div>
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2764.JPG"></div>
 </div>
 ---
 
@@ -351,8 +351,8 @@ The artworks in this collection have been generously donated to this fundraising
 <div class="carousel">
     <button class="prev" onclick="moveSlide(-1)">❮</button>
     <div class="carousel-container">
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/7A40ADC1-6294-4197-A9B1-11EA654D4082.JPG" alt="Slide 1"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/09279E02-9BE8-49A3-A7CD-B6ABB96E6BE3.JPG" alt="Slide 2"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/09279E02-9BE8-49A3-A7CD-B6ABB96E6BE3.JPG" alt="Slide 1"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/7A40ADC1-6294-4197-A9B1-11EA654D4082.JPG" alt="Slide 2"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/B50D0729-22CB-4356-8CBD-673BF0C3EE5D.JPG" alt="Slide 3"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/EBE778D9-1CCB-4C46-AD59-CBF893308E15.JPG" alt="Slide 4"></div>
         </div>
