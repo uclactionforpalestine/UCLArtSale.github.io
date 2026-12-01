@@ -119,11 +119,12 @@ The artworks in this collection have been generously donated to this fundraising
     <button class="prev" onclick="moveSlide(-1)">❮</button>
     <div class="carousel-container">
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/2BDF8940-1ABB-421F-9A71-097AA4D44990.JPG" alt="Slide 1"></div>
-                <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/1AC77A30-09DC-40F1-831E-91DA95500E73.JPG" alt="Slide 2"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/9F4D9FA2-39D5-43FB-83EA-5A5E479142C2.JPG" alt="Slide 3"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/1AC77A30-09DC-40F1-831E-91DA95500E73.JPG" alt="Slide 2"></div>
+        <div class="carousel-slide"><img src="[http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2651 - Ali Jaffar.jpeg](http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/9F4D9FA2-39D5-43FB-83EA-5A5E479142C2.JPG)" alt="Slide 3"></div>
             </div>
     <button class="next" onclick="moveSlide(1)">❯</button>
 </div>
+
 <style>
     .carousel {
         position: relative;
@@ -185,7 +186,6 @@ The artworks in this collection have been generously donated to this fundraising
         document.querySelector('.carousel-container').style.transform = `translateX(${-slideIndex * 100}%)`; // Adjust this value to your image width
     }
 </script>
-
 ---
 <h2 style="text-align: center;">Ruan Murphy</h2>
 
