@@ -482,9 +482,9 @@ The artworks in this collection have been generously donated to this fundraising
 <div class="carousel">
     <button class="prev" onclick="moveSlide(-1)">❮</button>
     <div class="carousel-container">
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/5224FCE7-D78F-46AB-BF13-43BFB9D58732.JPG" alt="Slide 1"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/D022AFB4-4CD1-47E5-8A3C-5DEFED43834F.JPG" alt="Slide 2"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/FCB16AB3-39B1-4A71-BEA4-71E99A88E059.JPG" alt="Slide 3"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/FCB16AB3-39B1-4A71-BEA4-71E99A88E059.JPG" alt="Slide 1"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/5224FCE7-D78F-46AB-BF13-43BFB9D58732.JPG" alt="Slide 2"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/D022AFB4-4CD1-47E5-8A3C-5DEFED43834F.JPG" alt="Slide 3"></div>
         </div>
     <button class="next" onclick="moveSlide(1)">❯</button>
 </div>
