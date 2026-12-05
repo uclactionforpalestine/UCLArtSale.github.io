@@ -19,7 +19,7 @@ The artworks in this collection have been generously donated to this fundraising
 ---
 
 <h2 style="text-align: center;">UCL Ahlul-Bayt Society Pictures</h2>
-
+£10 - Printed photograph from UCL Ahlul-Bayt Islamic society (15/16 available) 
 <div class="carousel" id="carousel1">
     <button class="prev" onclick="moveSlide('carousel1', -1)">❮</button>
     <div class="carousel-container">
@@ -114,12 +114,15 @@ The artworks in this collection have been generously donated to this fundraising
 ---
 
 <h2 style="text-align: center;">Spelling Mistakes Cost Lives</h2>
+£100 - Signed limited edition print of "Occupation" + Stickers by Spelling Mistakes Cost Lives (1/2 available)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/5897e0_4e8dca2df8ee4a51891394489cdf0b09mv2-scaled.jpg"></div>
 
 ---
 <h2 style="text-align: center;">SkinDeep</h2>
-
+£30 - SkinDeep magazine "Anthology" (2/2 available)
+£25 - SkinDeep magazine "Is This The End" (2/2 available)
+£25 - SkinDeep magazine "Play" (SOLD)
 <div class="carousel" id="carousel2">
     <button class="prev" onclick="moveSlide('carousel2', -1)">❮</button>
     <div class="carousel-container">
@@ -184,52 +187,61 @@ The artworks in this collection have been generously donated to this fundraising
 ---
 
 <h2 style="text-align: center;">Ruan Murphy</h2>
+£18 - Poster "Ceasefire Now" A4 print by Ruan (SOLD)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2799.jpg"></div>
 
 ---
 
 <h2 style="text-align: center;">Peckham Keffiyeh</h2>
+£20 - Peckham Keffiyeh banner "Stop Arming Israel"  (4/5 available)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2764.JPG"></div>
 
 ---
 
 <h2 style="text-align: center;">Matthew Collings</h2>
+£400 - "Walls of the Frieze fair are dripping with blood" coloured pencil drawing by Matthew Collings (1/1 available)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/MatthewCollings.png"></div>
 
 ---
 
 <h2 style="text-align: center;">Maqam Books</h2>
+£18 - Signed book copy of “Huna” by Abdelrahman Elgendy donated by Maqam Books (SOLD)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-10-29 at 10.43.20.png"></div>
 
 ---
 
 <h2 style="text-align: center;">Louie Adams</h2>
+£30 - Free Palestine drawing by Louie Adams (1/1 available)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/C42905AA-EEA1-4AF7-94C4-A685C67B3B1A 2.JPG"></div>
 
 ---
 
 <h2 style="text-align: center;">Julia Maddison</h2>
+£50 - "The Captive" monotype on paper 42cm x 30cm by Julia Maddison (SOLD)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/44CBCBBB-F64C-4B0F-8D88-B01D4225293D (1).JPG"></div>
 
 ---
 
 <h2 style="text-align: center;">Hamja Ahsan</h2>
+£30 - Riso print poster 'Sinéad O'Connor' by Hamja Ahsan (3/3 available)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-10-29 at 10.19.38.png"></div>
 ---
 
 <h2 style="text-align: center;">Zeloot Illustrations</h2>
+£75 - "Respect Existence Except Resistance" woodcut + silkscreen (1/1 available)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2814.jpg"></div>
 ---
 
 <h2 style="text-align: center;">Autonomous Design Collective</h2>
+
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/B4D2323E-7F28-4B8C-9395-5C389737172A.JPG"></div>
 ---
