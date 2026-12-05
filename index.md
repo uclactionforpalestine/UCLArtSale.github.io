@@ -16,10 +16,11 @@ The artworks in this collection have been generously donated to this fundraising
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/F7232A20-A6F3-440B-A918-19B46AD6CDE8.JPG"></div>
 
 ---
+
 <h2 style="text-align: center;">UCL Ahlul-Bayt Society Pictures</h2>
 
-<div class="carousel">
-    <button class="prev" onclick="moveSlide(-1)">❮</button>
+<div class="carousel" id="carousel1">
+    <button class="prev" onclick="moveSlide('carousel1', -1)">❮</button>
     <div class="carousel-container">
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2649 - Ali Jaffar.jpeg" alt="Slide 1"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2650 - Ali Jaffar.jpeg" alt="Slide 2"></div>
@@ -39,7 +40,7 @@ The artworks in this collection have been generously donated to this fundraising
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2664 - Ali Jaffar.jpeg"
                                         alt="Slide 16"></div>
             </div>
-    <button class="next" onclick="moveSlide(1)">❯</button>
+    <button class="next" onclick="moveSlide('carousel1', 1)">❯</button>
 </div>
 
 <style>
@@ -95,15 +96,20 @@ The artworks in this collection have been generously donated to this fundraising
 </style>
 
 <script>
-    let slideIndex = 0;
+    function moveSlide(carouselId, n) {
+        const carousel = document.getElementById(carouselId);
+        const slides = carousel.querySelectorAll('.carousel-slide');
 
-    function moveSlide(n) {
-        const slides = document.querySelectorAll('.carousel-slide');
+        let slideIndex = Number(carousel.dataset.index || 0);
+
         slideIndex = (slideIndex + n + slides.length) % slides.length;
-        document.querySelector('.carousel-container').style.transform = `translateX(${-slideIndex * 100}%)`; // Adjust this value to your image width
+
+        carousel.dataset.index = slideIndex;
+
+        carousel.querySelector('.carousel-container').style.transform =
+            `translateX(${-slideIndex * 100}%)`;
     }
 </script>
-
 ---
 
 <h2 style="text-align: center;">Spelling Mistakes Cost Lives</h2>
@@ -113,14 +119,14 @@ The artworks in this collection have been generously donated to this fundraising
 ---
 <h2 style="text-align: center;">SkinDeep</h2>
 
-<div class="carousel">
-    <button class="prev" onclick="moveSlide(-1)">❮</button>
+<div class="carousel" id="carousel2">
+    <button class="prev" onclick="moveSlide('carousel2', -1)">❮</button>
     <div class="carousel-container">
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/2BDF8940-1ABB-421F-9A71-097AA4D44990.JPG" alt="Slide 1"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/1AC77A30-09DC-40F1-831E-91DA95500E73.JPG" alt="Slide 2"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/9F4D9FA2-39D5-43FB-83EA-5A5E479142C2.JPG" alt="Slide 3"></div>
             </div>
-    <button class="next" onclick="moveSlide(1)">❯</button>
+    <button class="next"  onclick="moveSlide('carousel2', 1)">❯</button>
 </div>
 
 <style>
@@ -174,16 +180,6 @@ The artworks in this collection have been generously donated to this fundraising
         right: 10px;
     }
 </style>
-
-<script>
-    let slideIndex = 0;
-
-    function moveSlide(n) {
-        const slides = document.querySelectorAll('.carousel-slide');
-        slideIndex = (slideIndex + n + slides.length) % slides.length;
-        document.querySelector('.carousel-container').style.transform = `translateX(${-slideIndex * 100}%)`; // Adjust this value to your image width
-    }
-</script>
 ---
 
 <h2 style="text-align: center;">Ruan Murphy</h2>
@@ -249,14 +245,14 @@ The artworks in this collection have been generously donated to this fundraising
 
 <h2 style="text-align: center;">Artists For Gaza - James White</h2>
 
-<div class="carousel">
-    <button class="prev" onclick="moveSlide(-1)">❮</button>
+<div class="carousel" id="carousel3">
+    <button class="prev" onclick="moveSlide('carousel3', -1)">❮</button>
     <div class="carousel-container">
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/041BA9DA-260B-4FE8-A169-1B993980E039.JPG" alt="Slide 1"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/E6A37140-306E-41A1-A052-C9C5C27FCC2D.JPG" alt="Slide 2"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/BFB75B97-3F58-41AF-B9CA-B9E3922B186F.JPG" alt="Slide 3"></div>
         </div>
-    <button class="next" onclick="moveSlide(1)">❯</button>
+    <button class="next" onclick="moveSlide('carousel3',1)">❯</button>
 </div>
 
 <style>
@@ -311,16 +307,6 @@ The artworks in this collection have been generously donated to this fundraising
     }
 </style>
 
-<script>
-    let slideIndex = 0;
-
-    function moveSlide(n) {
-        const slides = document.querySelectorAll('.carousel-slide');
-        slideIndex = (slideIndex + n + slides.length) % slides.length;
-        document.querySelector('.carousel-container').style.transform = `translateX(${-slideIndex * 100}%)`; // Adjust this value to your image width
-    }
-</script>
-
 ---
 <h2 style="text-align: center;">Tatreez Collective</h2>
 
@@ -330,15 +316,15 @@ The artworks in this collection have been generously donated to this fundraising
 ---
 <h2 style="text-align: center;">Ayesha</h2>
 
-<div class="carousel">
-    <button class="prev" onclick="moveSlide(-1)">❮</button>
+<div class="carousel" id="carousel4">
+    <button class="prev" onclick="moveSlide('carousel4', -1)">❮</button>
     <div class="carousel-container">
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/09279E02-9BE8-49A3-A7CD-B6ABB96E6BE3.JPG" alt="Slide 1"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/7A40ADC1-6294-4197-A9B1-11EA654D4082.JPG" alt="Slide 2"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/B50D0729-22CB-4356-8CBD-673BF0C3EE5D.JPG" alt="Slide 3"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/EBE778D9-1CCB-4C46-AD59-CBF893308E15.JPG" alt="Slide 4"></div>
         </div>
-    <button class="next" onclick="moveSlide(1)">❯</button>
+    <button class="next" onclick="moveSlide('carousel4',1)">❯</button>
 </div>
 
 <style>
@@ -393,26 +379,17 @@ The artworks in this collection have been generously donated to this fundraising
     }
 </style>
 
-<script>
-    let slideIndex = 0;
-
-    function moveSlide(n) {
-        const slides = document.querySelectorAll('.carousel-slide');
-        slideIndex = (slideIndex + n + slides.length) % slides.length;
-        document.querySelector('.carousel-container').style.transform = `translateX(${-slideIndex * 100}%)`; // Adjust this value to your image width
-    }
-</script>
 ---
 <h2 style="text-align: center;">Badges/Magnets</h2>
 
-<div class="carousel">
-    <button class="prev" onclick="moveSlide(-1)">❮</button>
+<div class="carousel" id="carousel5">
+    <button class="prev" onclick="moveSlide('carousel5', -1)">❮</button>
     <div class="carousel-container">
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2840.jpg" alt="Slide 1"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2841.jpg" alt="Slide 2"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2842.jpg" alt="Slide 3"></div>
         </div>
-    <button class="next" onclick="moveSlide(1)">❯</button>
+    <button class="next" onclick="moveSlide('carousel5', 1)">❯</button>
 </div>
 
 <style>
@@ -467,26 +444,17 @@ The artworks in this collection have been generously donated to this fundraising
     }
 </style>
 
-<script>
-    let slideIndex = 0;
-
-    function moveSlide(n) {
-        const slides = document.querySelectorAll('.carousel-slide');
-        slideIndex = (slideIndex + n + slides.length) % slides.length;
-        document.querySelector('.carousel-container').style.transform = `translateX(${-slideIndex * 100}%)`; // Adjust this value to your image width
-    }
-</script>
 ----
 <h2 style="text-align: center;">Jake Chapman</h2>
 
-<div class="carousel">
-    <button class="prev" onclick="moveSlide(-1)">❮</button>
+<div class="carousel" id="carousel6">
+    <button class="prev" onclick="moveSlide('carousel6', -1)">❮</button>
     <div class="carousel-container">
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/FCB16AB3-39B1-4A71-BEA4-71E99A88E059.JPG" alt="Slide 1"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/5224FCE7-D78F-46AB-BF13-43BFB9D58732.JPG" alt="Slide 2"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/D022AFB4-4CD1-47E5-8A3C-5DEFED43834F.JPG" alt="Slide 3"></div>
         </div>
-    <button class="next" onclick="moveSlide(1)">❯</button>
+    <button class="next" onclick="moveSlide('carousel6',1)">❯</button>
 </div>
 
 <style>
@@ -541,25 +509,17 @@ The artworks in this collection have been generously donated to this fundraising
     }
 </style>
 
-<script>
-    let slideIndex = 0;
-
-    function moveSlide(n) {
-        const slides = document.querySelectorAll('.carousel-slide');
-        slideIndex = (slideIndex + n + slides.length) % slides.length;
-        document.querySelector('.carousel-container').style.transform = `translateX(${-slideIndex * 100}%)`; // Adjust this value to your image width
-    }
-</script>
 ---
 <h2 style="text-align: center;">Let's Talk Palestine</h2>
 
-<div class="carousel">
-    <button class="prev" onclick="moveSlide(-1)">❮</button>
+
+<div class="carousel" id="carousel7">
+    <button class="prev" onclick="moveSlide('carousel7', -1)">❮</button>
     <div class="carousel-container">
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/9cd53b04-4133-4b32-8263-6ba75e2e5f2b.JPG" alt="Slide 1"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/25e4380a-809a-457c-b2b4-203760de9b83.JPG" alt="Slide 2"></div>
         </div>
-    <button class="next" onclick="moveSlide(1)">❯</button>
+    <button class="next" onclick="moveSlide('carousel7',1)">❯</button>
 </div>
 
 <style>
@@ -614,21 +574,11 @@ The artworks in this collection have been generously donated to this fundraising
     }
 </style>
 
-<script>
-    let slideIndex = 0;
-
-    function moveSlide(n) {
-        const slides = document.querySelectorAll('.carousel-slide');
-        slideIndex = (slideIndex + n + slides.length) % slides.length;
-        document.querySelector('.carousel-container').style.transform = `translateX(${-slideIndex * 100}%)`; // Adjust this value to your image width
-    }
-</script>
-
 ---
 <h2 style="text-align: center;">Nelson Mandela Lithographs</h2>
 
-<div class="carousel">
-    <button class="prev" onclick="moveSlide(-1)">❮</button>
+<div class="carousel" id="carousel8">
+    <button class="prev" onclick="moveSlide('carousel8', -1)">❮</button>
     <div class="carousel-container">
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/3A5E2D3B-12F1-471B-A7B9-8FCFD334B2EE.JPG" alt="Slide 1"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/1CECA447-C850-4D64-AE40-B88B26448236.JPG" alt="Slide 2"></div>
@@ -637,7 +587,7 @@ The artworks in this collection have been generously donated to this fundraising
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/D06C6C75-7034-4F2B-9C54-545A872FE04B.JPG" alt="Slide 5"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/F147F26F-6BE0-453D-95AC-30B17A7010CA.JPG" alt="Slide 6"></div>
         </div>
-    <button class="next" onclick="moveSlide(1)">❯</button>
+    <button class="next" onclick="moveSlide('carousel8', 1)">❯</button>
 </div>
 
 <style>
@@ -691,15 +641,5 @@ The artworks in this collection have been generously donated to this fundraising
         right: 10px;
     }
 </style>
-
-<script>
-    let slideIndex = 0;
-
-    function moveSlide(n) {
-        const slides = document.querySelectorAll('.carousel-slide');
-        slideIndex = (slideIndex + n + slides.length) % slides.length;
-        document.querySelector('.carousel-container').style.transform = `translateX(${-slideIndex * 100}%)`; // Adjust this value to your image width
-    }
-</script>
 
 ---
