@@ -12,6 +12,7 @@ The artworks in this collection have been generously donated to this fundraising
 ---
 
 <h2 style="text-align: center;">Tarun</h2>
+£25 - Printed photograph of Palestine protestor in A3 by Tarun (3/3 available)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/F7232A20-A6F3-440B-A918-19B46AD6CDE8.JPG"></div>
 
@@ -576,6 +577,8 @@ The artworks in this collection have been generously donated to this fundraising
 
 ---
 <h2 style="text-align: center;">Nelson Mandela Lithographs</h2>
+
+£2000 - Single signed lithograph print from Nelson Mandela's "My Robben Island" series (3/5)
 
 <div class="carousel" id="carousel8">
     <button class="prev" onclick="moveSlide('carousel8', -1)">❮</button>
