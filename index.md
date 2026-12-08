@@ -26,7 +26,9 @@ The artworks in this collection have been generously donated to support our fund
 ---
 <h2 style="text-align: center;">Nelson Mandela Lithographs</h2>
 
-£2000 - Single signed lithograph print from Nelson Mandela's "My Robben Island" series (3/5)
+£2000 - Single signed lithograph print from Nelson Mandela's "My Robben Island" series (3/5, "The Window" and "The Lighthouse" SOLD )
+
+Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first Black president, began creating drawings and lithographs in 2001, in his eighties, to raise funds for causes close to his heart. He spent 18 years in prison on Robben Island ovver his role in the anti-apartheid struggle. A set of lithographs from Nelson Mandela’s series “My Robben Island” was generously donated to our art sale. This full signed set includes "The Window", "The Cell", "The Church", "The Lighthouse", "The Harbour", and "The Motivation" behind the entire collection.
 
 <div class="carousel" id="carousel8">
     <button class="prev" onclick="moveSlide('carousel8', -1)">❮</button>
