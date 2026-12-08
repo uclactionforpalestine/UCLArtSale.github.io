@@ -36,6 +36,7 @@ See <a href="https://www.jillgibbon.co.uk/giftsfromthearmstrade">www.jillgibbon.
 
 Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first Black president, began creating drawings and lithographs in 2001, in his eighties, to raise funds for causes close to his heart. He spent 18 years in prison on Robben Island ovver his role in the anti-apartheid struggle. A set of lithographs from Nelson Mandela’s series “My Robben Island” was generously donated to our art sale. This full signed set includes "The Window", "The Cell", "The Church", "The Lighthouse", "The Harbour", and "The Motivation" behind the entire collection.
 
+See <a href="https://www.artsy.net/artwork/nelson-mandela-my-robben-island-2">My Robben Island</a>
 <div class="carousel" id="carousel8">
     <button class="prev" onclick="moveSlide('carousel8', -1)">❮</button>
     <div class="carousel-container">
@@ -105,6 +106,7 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
 <h2 style="text-align: center;">Spelling Mistakes Cost Lives</h2>
 £100 - Signed limited edition print of "Occupation" + Stickers by Spelling Mistakes Cost Lives (1/2 available)
 
+See <a href="https://www.spellingmistakescostlives.com/product-page/occupation-limited-edition-giclee-print/">Occupation Poster</a>
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/5897e0_4e8dca2df8ee4a51891394489cdf0b09mv2-scaled.jpg"></div>
 
@@ -112,6 +114,7 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
 <h2 style="text-align: center;">Maqam Books</h2>
 £18 - Signed book copy of “Huna” by Abdelrahman Elgendy donated by Maqam Books (SOLD)
 
+See <a href="https://www.maqam.uk/books/p/huna">Huna</a>
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-10-29 at 10.43.20.png"></div>
 ---
@@ -201,6 +204,7 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
 <h2 style="text-align: center;">Badges/Magnets</h2>
 £5- Handmade palestine flag clay magnets (20/25 available)
 £5 - Handmade badges (choose from watermelon, dove, Palestine flag) (10/20 available)
+
 <div class="carousel" id="carousel5">
     <button class="prev" onclick="moveSlide('carousel5', -1)">❮</button>
     <div class="carousel-container">
@@ -273,6 +277,8 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
 £30 - SkinDeep magazine "Anthology" (2/2 available)
 £25 - SkinDeep magazine "Is This The End" (2/2 available)
 £25 - SkinDeep magazine "Play" (SOLD)
+
+See <a href="https://skindeepmag.com/products">Skin Deep</a>
 <div class="carousel" id="carousel2">
     <button class="prev" onclick="moveSlide('carousel2', -1)">❮</button>
     <div class="carousel-container">
@@ -489,6 +495,8 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
 ---
 <h2 style="text-align: center;">Artists For Gaza</h2>
 £600 - Artists For Gaza Poster signed by Paul Weller, Paul Simonon, and Kevin Rowland (1/1 available)
+
+See <a href="https://artistsforgaza.org.uk/shop/product/signed-framed-poster-paul-weller-paul-simonon-jerry-dammers-suggs-mike-barson-kevin-rowland/">Signed Artists For Gaza Poster</a>
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/38A0E649-8038-4CB1-A841-178F64022FB7.JPG"></div>
 ---
@@ -665,5 +673,7 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
 ---
 <h2 style="text-align: center;">Tatreez Collective</h2>
 £35 - Tahriri Embroidery Kit from Tatreez Collective (SOLD)
+
+See <a href="https://www.thetatreezcollective.co.uk/shop-all/p/tahriri-embroidery-kit">Tahriri Embroidery Kit</a>
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Palestinian+Embroidery+Kit+Flat+Lay.png"></div>
