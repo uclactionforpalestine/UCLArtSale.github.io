@@ -11,8 +11,8 @@ The artworks in this collection have been generously donated to support our fund
 
 <div style="text-align:center">    
   <a href="https://docs.google.com/forms/d/e/1FAIpQLSf0xAtOJaL35gLt3cIi0G23wvKAYvMy73hZMamtb-6YGcBzmQ/viewform?usp=sharing&ouid=104524628522570406214">BUY ART HERE</a>
-  
 </div>
+
 ---
 
 <h2 style="text-align: center;">Tarun</h2>
