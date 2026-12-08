@@ -131,6 +131,7 @@ See <a href="https://www.maqam.uk/books/p/huna">Huna</a>
 ---
 <h2 style="text-align: center;">Let's Talk Palestine</h2>
 £15 - Palestine sticker pack by Let's Talk Palestine (3/5 available)
+
 £15 - Revolution poster by Let's Talk Palestine (20/20 available)
 
 <div class="carousel" id="carousel7">
@@ -203,6 +204,7 @@ See <a href="https://www.maqam.uk/books/p/huna">Huna</a>
 ---
 <h2 style="text-align: center;">Badges/Magnets</h2>
 £5- Handmade palestine flag clay magnets (20/25 available)
+
 £5 - Handmade badges (choose from watermelon, dove, Palestine flag) (10/20 available)
 
 <div class="carousel" id="carousel5">
