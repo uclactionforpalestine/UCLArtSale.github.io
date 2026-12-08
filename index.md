@@ -9,6 +9,7 @@ UCL Action for Palestine launched this art sale as a mutual-aid initiative to su
 
 The artworks in this collection have been generously donated to support our fundraising efforts. If you have any questions or would like to contribute your own artwork, please contact uclactionforpalestine@gmail.com.
 
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSf0xAtOJaL35gLt3cIi0G23wvKAYvMy73hZMamtb-6YGcBzmQ/viewform?usp=sharing&ouid=104524628522570406214">BUY ART HERE</a> 
 ---
 
 <h2 style="text-align: center;">Tarun</h2>
@@ -103,10 +104,73 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/5897e0_4e8dca2df8ee4a51891394489cdf0b09mv2-scaled.jpg"></div>
 
 ---
-<h2 style="text-align: center;">Ruan Murphy</h2>
-£18 - Poster "Ceasefire Now" A4 print by Ruan (SOLD)
-<div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2799.jpg"></div>
+
+<h2 style="text-align: center;">SkinDeep</h2>
+£30 - SkinDeep magazine "Anthology" (2/2 available)
+£25 - SkinDeep magazine "Is This The End" (2/2 available)
+£25 - SkinDeep magazine "Play" (SOLD)
+<div class="carousel" id="carousel2">
+    <button class="prev" onclick="moveSlide('carousel2', -1)">❮</button>
+    <div class="carousel-container">
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/2BDF8940-1ABB-421F-9A71-097AA4D44990.JPG" alt="Slide 1"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/1AC77A30-09DC-40F1-831E-91DA95500E73.JPG" alt="Slide 2"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/9F4D9FA2-39D5-43FB-83EA-5A5E479142C2.JPG" alt="Slide 3"></div>
+            </div>
+    <button class="next"  onclick="moveSlide('carousel2', 1)">❯</button>
+</div>
+
+<style>
+    .carousel {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        margin: auto;
+        overflow: hidden;
+    }
+
+    .carousel-container {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+        width: 100%; /* 540px * 3 images */
+    }
+
+    .carousel-slide {
+        flex-shrink: 0;
+        width: 100%;
+        height: 100%;
+        border: none; /* Remove iframe borders */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .carousel-slide img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain; /* Ensures the image fits within the slide */
+    }
+
+    .prev, .next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: rgba(0, 0, 0, 0.5);
+        color: white;
+        border: none;
+        padding: 10px;
+        cursor: pointer;
+        z-index: 10;
+    }
+
+    .prev {
+        left: 10px;
+    }
+
+    .next {
+        right: 10px;
+    }
+</style>
+
 ---
 <h2 style="text-align: center;">Louie Adams</h2>
 £30 - Free Palestine drawing by Louie Adams (1/1 available)
@@ -178,74 +242,23 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
         right: 10px;
     }
 </style>
+---
+<h2 style="text-align: center;">Maqam Books</h2>
+£18 - Signed book copy of “Huna” by Abdelrahman Elgendy donated by Maqam Books (SOLD)
+
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-10-29 at 10.43.20.png"></div>
 
 ---
-
-<h2 style="text-align: center;">SkinDeep</h2>
-£30 - SkinDeep magazine "Anthology" (2/2 available)
-£25 - SkinDeep magazine "Is This The End" (2/2 available)
-£25 - SkinDeep magazine "Play" (SOLD)
-<div class="carousel" id="carousel2">
-    <button class="prev" onclick="moveSlide('carousel2', -1)">❮</button>
-    <div class="carousel-container">
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/2BDF8940-1ABB-421F-9A71-097AA4D44990.JPG" alt="Slide 1"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/1AC77A30-09DC-40F1-831E-91DA95500E73.JPG" alt="Slide 2"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/9F4D9FA2-39D5-43FB-83EA-5A5E479142C2.JPG" alt="Slide 3"></div>
-            </div>
-    <button class="next"  onclick="moveSlide('carousel2', 1)">❯</button>
-</div>
-
-<style>
-    .carousel {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        margin: auto;
-        overflow: hidden;
-    }
-
-    .carousel-container {
-        display: flex;
-        transition: transform 0.5s ease-in-out;
-        width: 100%; /* 540px * 3 images */
-    }
-
-    .carousel-slide {
-        flex-shrink: 0;
-        width: 100%;
-        height: 100%;
-        border: none; /* Remove iframe borders */
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
-
-    .carousel-slide img {
-        max-width: 100%;
-        max-height: 100%;
-        object-fit: contain; /* Ensures the image fits within the slide */
-    }
-
-    .prev, .next {
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        background-color: rgba(0, 0, 0, 0.5);
-        color: white;
-        border: none;
-        padding: 10px;
-        cursor: pointer;
-        z-index: 10;
-    }
-
-    .prev {
-        left: 10px;
-    }
-
-    .next {
-        right: 10px;
-    }
-</style>
+<h2 style="text-align: center;">Zeloot Illustrations</h2>
+£75 - "Respect Existence Except Resistance" woodcut + silkscreen (1/1 available)
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2814.jpg"></div>
+---
+<h2 style="text-align: center;">Ruan Murphy</h2>
+£18 - Poster "Ceasefire Now" A4 print by Ruan (SOLD)
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2799.jpg"></div>
 
 ---
 <h2 style="text-align: center;">Badges/Magnets</h2>
@@ -312,18 +325,6 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
         right: 10px;
     }
 </style>
----
-<h2 style="text-align: center;">Maqam Books</h2>
-£18 - Signed book copy of “Huna” by Abdelrahman Elgendy donated by Maqam Books (SOLD)
-
-<div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-10-29 at 10.43.20.png"></div>
-
----
-<h2 style="text-align: center;">Zeloot Illustrations</h2>
-£75 - "Respect Existence Except Resistance" woodcut + silkscreen (1/1 available)
-<div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2814.jpg"></div>
 ---
 <h2 style="text-align: center;">Peckham Keffiyeh</h2>
 £20 - Peckham Keffiyeh banner "Stop Arming Israel"  (4/5 available)
