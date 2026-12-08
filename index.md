@@ -24,33 +24,21 @@ The artworks in this collection have been generously donated to support our fund
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/cover+front+and+back.png"></div>
 
 ---
+<h2 style="text-align: center;">Nelson Mandela Lithographs</h2>
 
-<h2 style="text-align: center;">UCL Ahlul-Bayt Society Pictures</h2>
-£10 - Printed photograph from UCL Ahlul-Bayt Islamic society (15/16 available, slide 5 sold) 
+£2000 - Single signed lithograph print from Nelson Mandela's "My Robben Island" series (3/5)
 
-
-<div class="carousel" id="carousel1">
-    <button class="prev" onclick="moveSlide('carousel1', -1)">❮</button>
+<div class="carousel" id="carousel8">
+    <button class="prev" onclick="moveSlide('carousel8', -1)">❮</button>
     <div class="carousel-container">
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2649 - Ali Jaffar.jpeg" alt="Slide 1"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2650 - Ali Jaffar.jpeg" alt="Slide 2"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2651 - Ali Jaffar.jpeg" alt="Slide 3"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2652 - Ali Jaffar.jpeg" alt="Slide 4"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2653 - Ali Jaffar.jpeg" alt="Slide 5"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2654 - Ali Jaffar.jpeg" alt="Slide 6"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2655 - Ali Jaffar.jpeg" alt="Slide 7"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2656 - Ali Jaffar.jpeg" alt="Slide 8"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2657 - Ali Jaffar.jpeg" alt="Slide 9"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2658 - Ali Jaffar.jpeg" alt="Slide 10"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2659 - Ali Jaffar.jpeg" alt="Slide 11"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2660 - Ali Jaffar.jpeg" alt="Slide 12"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2661 - Ali Jaffar.jpeg" alt="Slide 13"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2662 - Ali Jaffar.jpeg" alt="Slide 14"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2663 - Ali Jaffar.jpeg" alt="Slide 15"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2664 - Ali Jaffar.jpeg"
-                                        alt="Slide 16"></div>
-            </div>
-    <button class="next" onclick="moveSlide('carousel1', 1)">❯</button>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/3A5E2D3B-12F1-471B-A7B9-8FCFD334B2EE.JPG" alt="Slide 1"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/1CECA447-C850-4D64-AE40-B88B26448236.JPG" alt="Slide 2"></div>
+         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/8EB34EF4-0654-4D8C-9CEC-FCC82BAD7AC8.JPG" alt="Slide 3"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/0456CDDD-5E74-4B1B-95AC-E45BEC6E67B3.JPG" alt="Slide 4"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/D06C6C75-7034-4F2B-9C54-545A872FE04B.JPG" alt="Slide 5"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/F147F26F-6BE0-453D-95AC-30B17A7010CA.JPG" alt="Slide 6"></div>
+        </div>
+    <button class="next" onclick="moveSlide('carousel8', 1)">❯</button>
 </div>
 
 <style>
@@ -65,7 +53,7 @@ The artworks in this collection have been generously donated to support our fund
     .carousel-container {
         display: flex;
         transition: transform 0.5s ease-in-out;
-        width: 100%; /* 540px * 16 images */
+        width: 100%; /* 540px * 6 images */
     }
 
     .carousel-slide {
@@ -104,22 +92,6 @@ The artworks in this collection have been generously donated to support our fund
         right: 10px;
     }
 </style>
-
-<script>
-    function moveSlide(carouselId, n) {
-        const carousel = document.getElementById(carouselId);
-        const slides = carousel.querySelectorAll('.carousel-slide');
-
-        let slideIndex = Number(carousel.dataset.index || 0);
-
-        slideIndex = (slideIndex + n + slides.length) % slides.length;
-
-        carousel.dataset.index = slideIndex;
-
-        carousel.querySelector('.carousel-container').style.transform =
-            `translateX(${-slideIndex * 100}%)`;
-    }
-</script>
 ---
 
 <h2 style="text-align: center;">Spelling Mistakes Cost Lives</h2>
@@ -210,6 +182,145 @@ The artworks in this collection have been generously donated to support our fund
 
 ---
 
+---
+<h2 style="text-align: center;">Badges/Magnets</h2>
+£5- Handmade palestine flag clay magnets (20/25 available)
+£5 - Handmade badges (choose from watermelon, dove, Palestine flag) (10/20 available)
+<div class="carousel" id="carousel5">
+    <button class="prev" onclick="moveSlide('carousel5', -1)">❮</button>
+    <div class="carousel-container">
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2840.jpg" alt="Slide 1"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2841.jpg" alt="Slide 2"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2842.jpg" alt="Slide 3"></div>
+        </div>
+    <button class="next" onclick="moveSlide('carousel5', 1)">❯</button>
+</div>
+
+<style>
+    .carousel {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        margin: auto;
+        overflow: hidden;
+    }
+
+    .carousel-container {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+        width: 100%; /* 540px * 3 images */
+    }
+
+    .carousel-slide {
+        flex-shrink: 0;
+        width: 100%;
+        height: 100%;
+        border: none; /* Remove iframe borders */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .carousel-slide img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain; /* Ensures the image fits within the slide */
+    }
+
+    .prev, .next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: rgba(0, 0, 0, 0.5);
+        color: white;
+        border: none;
+        padding: 10px;
+        cursor: pointer;
+        z-index: 10;
+    }
+
+    .prev {
+        left: 10px;
+    }
+
+    .next {
+        right: 10px;
+    }
+</style>
+---
+
+
+<h2 style="text-align: center;">Louie Adams</h2>
+£30 - Free Palestine drawing by Louie Adams (1/1 available)
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/C42905AA-EEA1-4AF7-94C4-A685C67B3B1A 2.JPG"></div>
+
+---
+<h2 style="text-align: center;">Let's Talk Palestine</h2>
+£15 - Palestine sticker pack by Let's Talk Palestine (3/5 available)
+£15 - Revolution poster by Let's Talk Palestine (20/20 available)
+
+<div class="carousel" id="carousel7">
+    <button class="prev" onclick="moveSlide('carousel7', -1)">❮</button>
+    <div class="carousel-container">
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/9cd53b04-4133-4b32-8263-6ba75e2e5f2b.JPG" alt="Slide 1"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/25e4380a-809a-457c-b2b4-203760de9b83.JPG" alt="Slide 2"></div>
+        </div>
+    <button class="next" onclick="moveSlide('carousel7',1)">❯</button>
+</div>
+
+<style>
+    .carousel {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        margin: auto;
+        overflow: hidden;
+    }
+
+    .carousel-container {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+        width: 100%; /* 540px * 2 images */
+    }
+
+    .carousel-slide {
+        flex-shrink: 0;
+        width: 100%;
+        height: 100%;
+        border: none; /* Remove iframe borders */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .carousel-slide img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain; /* Ensures the image fits within the slide */
+    }
+
+    .prev, .next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: rgba(0, 0, 0, 0.5);
+        color: white;
+        border: none;
+        padding: 10px;
+        cursor: pointer;
+        z-index: 10;
+    }
+
+    .prev {
+        left: 10px;
+    }
+
+    .next {
+        right: 10px;
+    }
+</style>
+---
 <h2 style="text-align: center;">Matthew Collings</h2>
 £400 - "Walls of the Frieze fair are dripping with blood" coloured pencil drawing by Matthew Collings (1/1 available)
 <div class="picture">
@@ -224,14 +335,6 @@ The artworks in this collection have been generously donated to support our fund
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-10-29 at 10.43.20.png"></div>
 
 ---
-
-<h2 style="text-align: center;">Louie Adams</h2>
-£30 - Free Palestine drawing by Louie Adams (1/1 available)
-<div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/C42905AA-EEA1-4AF7-94C4-A685C67B3B1A 2.JPG"></div>
-
----
-
 <h2 style="text-align: center;">Julia Maddison</h2>
 £50 - "The Captive" monotype on paper 42cm x 30cm by Julia Maddison (SOLD)
 <div class="picture">
@@ -408,72 +511,6 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
     }
 </style>
 
----
-<h2 style="text-align: center;">Badges/Magnets</h2>
-£5- Handmade palestine flag clay magnets (20/25 available)
-£5 - Handmade badges (choose from watermelon, dove, Palestine flag) (10/20 available)
-<div class="carousel" id="carousel5">
-    <button class="prev" onclick="moveSlide('carousel5', -1)">❮</button>
-    <div class="carousel-container">
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2840.jpg" alt="Slide 1"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2841.jpg" alt="Slide 2"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2842.jpg" alt="Slide 3"></div>
-        </div>
-    <button class="next" onclick="moveSlide('carousel5', 1)">❯</button>
-</div>
-
-<style>
-    .carousel {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        margin: auto;
-        overflow: hidden;
-    }
-
-    .carousel-container {
-        display: flex;
-        transition: transform 0.5s ease-in-out;
-        width: 100%; /* 540px * 3 images */
-    }
-
-    .carousel-slide {
-        flex-shrink: 0;
-        width: 100%;
-        height: 100%;
-        border: none; /* Remove iframe borders */
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
-
-    .carousel-slide img {
-        max-width: 100%;
-        max-height: 100%;
-        object-fit: contain; /* Ensures the image fits within the slide */
-    }
-
-    .prev, .next {
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        background-color: rgba(0, 0, 0, 0.5);
-        color: white;
-        border: none;
-        padding: 10px;
-        cursor: pointer;
-        z-index: 10;
-    }
-
-    .prev {
-        left: 10px;
-    }
-
-    .next {
-        right: 10px;
-    }
-</style>
-
 ----
 <h2 style="text-align: center;">Jake Chapman</h2>
 £400 - Paintings by Jake Chapman (3/3 available)
@@ -540,17 +577,33 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
 </style>
 
 ---
-<h2 style="text-align: center;">Let's Talk Palestine</h2>
-£15 - Palestine sticker pack by Let's Talk Palestine (3/5 available)
-£15 - Revolution poster by Let's Talk Palestine (20/20 available)
 
-<div class="carousel" id="carousel7">
-    <button class="prev" onclick="moveSlide('carousel7', -1)">❮</button>
+<h2 style="text-align: center;">UCL Ahlul-Bayt Society Pictures</h2>
+£10 - Printed photograph from UCL Ahlul-Bayt Islamic society (15/16 available, slide 5 sold) 
+
+
+<div class="carousel" id="carousel1">
+    <button class="prev" onclick="moveSlide('carousel1', -1)">❮</button>
     <div class="carousel-container">
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/9cd53b04-4133-4b32-8263-6ba75e2e5f2b.JPG" alt="Slide 1"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/25e4380a-809a-457c-b2b4-203760de9b83.JPG" alt="Slide 2"></div>
-        </div>
-    <button class="next" onclick="moveSlide('carousel7',1)">❯</button>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2649 - Ali Jaffar.jpeg" alt="Slide 1"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2650 - Ali Jaffar.jpeg" alt="Slide 2"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2651 - Ali Jaffar.jpeg" alt="Slide 3"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2652 - Ali Jaffar.jpeg" alt="Slide 4"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2653 - Ali Jaffar.jpeg" alt="Slide 5"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2654 - Ali Jaffar.jpeg" alt="Slide 6"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2655 - Ali Jaffar.jpeg" alt="Slide 7"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2656 - Ali Jaffar.jpeg" alt="Slide 8"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2657 - Ali Jaffar.jpeg" alt="Slide 9"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2658 - Ali Jaffar.jpeg" alt="Slide 10"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2659 - Ali Jaffar.jpeg" alt="Slide 11"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2660 - Ali Jaffar.jpeg" alt="Slide 12"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2661 - Ali Jaffar.jpeg" alt="Slide 13"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2662 - Ali Jaffar.jpeg" alt="Slide 14"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2663 - Ali Jaffar.jpeg" alt="Slide 15"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2664 - Ali Jaffar.jpeg"
+                                        alt="Slide 16"></div>
+            </div>
+    <button class="next" onclick="moveSlide('carousel1', 1)">❯</button>
 </div>
 
 <style>
@@ -565,7 +618,7 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
     .carousel-container {
         display: flex;
         transition: transform 0.5s ease-in-out;
-        width: 100%; /* 540px * 2 images */
+        width: 100%; /* 540px * 16 images */
     }
 
     .carousel-slide {
@@ -605,74 +658,19 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
     }
 </style>
 
----
-<h2 style="text-align: center;">Nelson Mandela Lithographs</h2>
+<script>
+    function moveSlide(carouselId, n) {
+        const carousel = document.getElementById(carouselId);
+        const slides = carousel.querySelectorAll('.carousel-slide');
 
-£2000 - Single signed lithograph print from Nelson Mandela's "My Robben Island" series (3/5)
+        let slideIndex = Number(carousel.dataset.index || 0);
 
-<div class="carousel" id="carousel8">
-    <button class="prev" onclick="moveSlide('carousel8', -1)">❮</button>
-    <div class="carousel-container">
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/3A5E2D3B-12F1-471B-A7B9-8FCFD334B2EE.JPG" alt="Slide 1"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/1CECA447-C850-4D64-AE40-B88B26448236.JPG" alt="Slide 2"></div>
-         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/8EB34EF4-0654-4D8C-9CEC-FCC82BAD7AC8.JPG" alt="Slide 3"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/0456CDDD-5E74-4B1B-95AC-E45BEC6E67B3.JPG" alt="Slide 4"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/D06C6C75-7034-4F2B-9C54-545A872FE04B.JPG" alt="Slide 5"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/F147F26F-6BE0-453D-95AC-30B17A7010CA.JPG" alt="Slide 6"></div>
-        </div>
-    <button class="next" onclick="moveSlide('carousel8', 1)">❯</button>
-</div>
+        slideIndex = (slideIndex + n + slides.length) % slides.length;
 
-<style>
-    .carousel {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        margin: auto;
-        overflow: hidden;
+        carousel.dataset.index = slideIndex;
+
+        carousel.querySelector('.carousel-container').style.transform =
+            `translateX(${-slideIndex * 100}%)`;
     }
-
-    .carousel-container {
-        display: flex;
-        transition: transform 0.5s ease-in-out;
-        width: 100%; /* 540px * 6 images */
-    }
-
-    .carousel-slide {
-        flex-shrink: 0;
-        width: 100%;
-        height: 100%;
-        border: none; /* Remove iframe borders */
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
-
-    .carousel-slide img {
-        max-width: 100%;
-        max-height: 100%;
-        object-fit: contain; /* Ensures the image fits within the slide */
-    }
-
-    .prev, .next {
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        background-color: rgba(0, 0, 0, 0.5);
-        color: white;
-        border: none;
-        padding: 10px;
-        cursor: pointer;
-        z-index: 10;
-    }
-
-    .prev {
-        left: 10px;
-    }
-
-    .next {
-        right: 10px;
-    }
-</style>
-
+</script>
 ---
