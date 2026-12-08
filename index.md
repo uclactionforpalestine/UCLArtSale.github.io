@@ -508,7 +508,7 @@ See <a href="https://artistsforgaza.org.uk/shop/product/signed-framed-poster-pau
 <div class="carousel" id="carousel4">
     <button class="prev" onclick="moveSlide('carousel4', -1)">❮</button>
     <div class="carousel-container">
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/09279E02-9BE8-49A3-A7CD-B6ABB96E6BE3.JPG" alt="Slide 1"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-12-08 at 19.51.02.png" alt="Slide 1"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/7A40ADC1-6294-4197-A9B1-11EA654D4082.JPG" alt="Slide 2"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/B50D0729-22CB-4356-8CBD-673BF0C3EE5D.JPG" alt="Slide 3"></div>
         <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/EBE778D9-1CCB-4C46-AD59-CBF893308E15.JPG" alt="Slide 4"></div>
