@@ -502,9 +502,13 @@ See <a href="https://artistsforgaza.org.uk/shop/product/signed-framed-poster-pau
 ---
 <h2 style="text-align: center;">Ayesha</h2>
 £15 - "ACAB - All Cats Are Beautiful" A5 poster by Ayeshah (SOLD)
+
 £15 - "Someone will remember us, even in another Time" A5 poster by Ayeshah (SOLD)
+
 £15 - "One must imagine Sisyphus happy " A5 poster by Ayeshah (1/1 available)
+
 £15 - "Sheela Na Gig " A5 poster by Ayeshah (1/1 available)
+
 <div class="carousel" id="carousel4">
     <button class="prev" onclick="moveSlide('carousel4', -1)">❮</button>
     <div class="carousel-container">
