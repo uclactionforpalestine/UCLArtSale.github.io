@@ -330,22 +330,15 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
     }
 </style>
 ---
-<h2 style="text-align: center;">Peckham Keffiyeh</h2>
-£20 - Peckham Keffiyeh banner "Stop Arming Israel"  (4/5 available)
-<div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2764.JPG"></div>
-
----
 <h2 style="text-align: center;">Matthew Collings</h2>
 £400 - "Walls of the Frieze fair are dripping with blood" coloured pencil drawing by Matthew Collings (1/1 available)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/MatthewCollings.png"></div>
 ---
-<h2 style="text-align: center;">Julia Maddison</h2>
-£50 - "The Captive" monotype on paper 42cm x 30cm by Julia Maddison (SOLD)
+<h2 style="text-align: center;">Peckham Keffiyeh</h2>
+£20 - Peckham Keffiyeh banner "Stop Arming Israel"  (4/5 available)
 <div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/44CBCBBB-F64C-4B0F-8D88-B01D4225293D (1).JPG"></div>
-
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2764.JPG"></div>
 ---
 
 <h2 style="text-align: center;">Hamja Ahsan</h2>
@@ -425,12 +418,6 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
 
 ---
 
-<h2 style="text-align: center;">Artists For Gaza</h2>
-£600 - Artists For Gaza Poster signed by Paul Weller, Paul Simonon, and Kevin Rowland (1/1 available)
-<div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/38A0E649-8038-4CB1-A841-178F64022FB7.JPG"></div>
----
-
 <h2 style="text-align: center;">Artists For Gaza - Chris Sullivan</h2>
 £400 -  Painting of Conga Player in A2 by Chris Sullivan, mixed media on card framed to 25 x 18 inches (1/1 available)
 <div class="picture">
@@ -502,11 +489,15 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
 </style>
 
 ---
-<h2 style="text-align: center;">Tatreez Collective</h2>
-£35 - Tahriri Embroidery Kit from Tatreez Collective (SOLD)
+<h2 style="text-align: center;">Artists For Gaza</h2>
+£600 - Artists For Gaza Poster signed by Paul Weller, Paul Simonon, and Kevin Rowland (1/1 available)
 <div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Palestinian+Embroidery+Kit+Flat+Lay.png"></div>
-
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/38A0E649-8038-4CB1-A841-178F64022FB7.JPG"></div>
+---
+<h2 style="text-align: center;">Julia Maddison</h2>
+£50 - "The Captive" monotype on paper 42cm x 30cm by Julia Maddison (SOLD)
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/44CBCBBB-F64C-4B0F-8D88-B01D4225293D (1).JPG"></div>
 ---
 <h2 style="text-align: center;">Ayesha</h2>
 £15 - "ACAB - All Cats Are Beautiful" A5 poster by Ayeshah (SOLD)
@@ -674,3 +665,7 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
     }
 </script>
 ---
+<h2 style="text-align: center;">Tatreez Collective</h2>
+£35 - Tahriri Embroidery Kit from Tatreez Collective (SOLD)
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Palestinian+Embroidery+Kit+Flat+Lay.png"></div>
