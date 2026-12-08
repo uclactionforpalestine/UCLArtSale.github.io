@@ -13,8 +13,8 @@ The artworks in this collection have been generously donated to support our fund
   <a href="https://docs.google.com/forms/d/e/1FAIpQLSf0xAtOJaL35gLt3cIi0G23wvKAYvMy73hZMamtb-6YGcBzmQ/viewform?usp=sharing&ouid=104524628522570406214">BUY ART HERE</a>
 </div>
 
----
 
+---
 <h2 style="text-align: center;">Tarun</h2>
 £25 - Printed photograph of Palestine protestor in A3 by Tarun (3/3 available)
 <div class="picture">
