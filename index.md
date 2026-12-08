@@ -24,6 +24,8 @@ The artworks in this collection have been generously donated to support our fund
 
 <h2 style="text-align: center;">Jill Gibbon</h2>
 £18 - Jill Gibbons book "Gifts from the Arms Trade" (23/28 available)
+
+See <a href="https://www.jillgibbon.co.uk/giftsfromthearmstrade">www.jillgibbon.co.uk/giftsfromthearmstrade</a>
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/cover+front+and+back.png"></div>
 
