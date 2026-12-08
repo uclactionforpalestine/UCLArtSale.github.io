@@ -10,7 +10,7 @@ UCL Action for Palestine launched this art sale as a mutual-aid initiative to su
 The artworks in this collection have been generously donated to support our fundraising efforts. If you have any questions or would like to contribute your own artwork, please contact uclactionforpalestine@gmail.com.
 
 <div style="text-align:center">    
-  <h2 href="https://docs.google.com/forms/d/e/1FAIpQLSf0xAtOJaL35gLt3cIi0G23wvKAYvMy73hZMamtb-6YGcBzmQ/viewform?usp=sharing&ouid=104524628522570406214">BUY ART HERE</h2>
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSf0xAtOJaL35gLt3cIi0G23wvKAYvMy73hZMamtb-6YGcBzmQ/viewform?usp=sharing&ouid=104524628522570406214">BUY ART HERE</a>
   
 </div>
 ---
@@ -98,6 +98,13 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
         right: 10px;
     }
 </style>
+---
+<h2 style="text-align: center;">Maqam Books</h2>
+£18 - Signed book copy of “Huna” by Abdelrahman Elgendy donated by Maqam Books (SOLD)
+
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-10-29 at 10.43.20.png"></div>
+
 ---
 
 <h2 style="text-align: center;">Spelling Mistakes Cost Lives</h2>
@@ -246,13 +253,7 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
     }
 </style>
 ---
-<h2 style="text-align: center;">Maqam Books</h2>
-£18 - Signed book copy of “Huna” by Abdelrahman Elgendy donated by Maqam Books (SOLD)
 
-<div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-10-29 at 10.43.20.png"></div>
-
----
 <h2 style="text-align: center;">Zeloot Illustrations</h2>
 £75 - "Respect Existence Except Resistance" woodcut + silkscreen (1/1 available)
 <div class="picture">
