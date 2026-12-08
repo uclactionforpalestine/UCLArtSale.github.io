@@ -103,11 +103,10 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/5897e0_4e8dca2df8ee4a51891394489cdf0b09mv2-scaled.jpg"></div>
 
 ---
-
-<h2 style="text-align: center;">Autonomous Design Collective</h2>
-Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
+<h2 style="text-align: center;">Ruan Murphy</h2>
+£18 - Poster "Ceasefire Now" A4 print by Ruan (SOLD)
 <div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/B4D2323E-7F28-4B8C-9395-5C389737172A.JPG"></div>
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2799.jpg"></div>
 ---
 <h2 style="text-align: center;">Louie Adams</h2>
 £30 - Free Palestine drawing by Louie Adams (1/1 available)
@@ -247,24 +246,6 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
         right: 10px;
     }
 </style>
----
-
-<h2 style="text-align: center;">Peckham Keffiyeh</h2>
-£20 - Peckham Keffiyeh banner "Stop Arming Israel"  (4/5 available)
-<div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2764.JPG"></div>
----
-<h2 style="text-align: center;">Matthew Collings</h2>
-£400 - "Walls of the Frieze fair are dripping with blood" coloured pencil drawing by Matthew Collings (1/1 available)
-<div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/MatthewCollings.png"></div>
-
----
----
-<h2 style="text-align: center;">Ruan Murphy</h2>
-£18 - Poster "Ceasefire Now" A4 print by Ruan (SOLD)
-<div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2799.jpg"></div>
 
 ---
 <h2 style="text-align: center;">Badges/Magnets</h2>
@@ -339,6 +320,22 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-10-29 at 10.43.20.png"></div>
 
 ---
+<h2 style="text-align: center;">Zeloot Illustrations</h2>
+£75 - "Respect Existence Except Resistance" woodcut + silkscreen (1/1 available)
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2814.jpg"></div>
+---
+<h2 style="text-align: center;">Peckham Keffiyeh</h2>
+£20 - Peckham Keffiyeh banner "Stop Arming Israel"  (4/5 available)
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2764.JPG"></div>
+
+---
+<h2 style="text-align: center;">Matthew Collings</h2>
+£400 - "Walls of the Frieze fair are dripping with blood" coloured pencil drawing by Matthew Collings (1/1 available)
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/MatthewCollings.png"></div>
+---
 <h2 style="text-align: center;">Julia Maddison</h2>
 £50 - "The Captive" monotype on paper 42cm x 30cm by Julia Maddison (SOLD)
 <div class="picture">
@@ -352,10 +349,75 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-10-29 at 10.19.38.png"></div>
 ---
 
-<h2 style="text-align: center;">Zeloot Illustrations</h2>
-£75 - "Respect Existence Except Resistance" woodcut + silkscreen (1/1 available)
+<h2 style="text-align: center;">Autonomous Design Collective</h2>
+Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
 <div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2814.jpg"></div>
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/B4D2323E-7F28-4B8C-9395-5C389737172A.JPG"></div>
+---
+<h2 style="text-align: center;">Jake Chapman</h2>
+£400 - Paintings by Jake Chapman (3/3 available)
+<div class="carousel" id="carousel6">
+    <button class="prev" onclick="moveSlide('carousel6', -1)">❮</button>
+    <div class="carousel-container">
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/FCB16AB3-39B1-4A71-BEA4-71E99A88E059.JPG" alt="Slide 1"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/5224FCE7-D78F-46AB-BF13-43BFB9D58732.JPG" alt="Slide 2"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/D022AFB4-4CD1-47E5-8A3C-5DEFED43834F.JPG" alt="Slide 3"></div>
+        </div>
+    <button class="next" onclick="moveSlide('carousel6',1)">❯</button>
+</div>
+
+<style>
+    .carousel {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        margin: auto;
+        overflow: hidden;
+    }
+
+    .carousel-container {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+        width: 100%; /* 540px * 3 images */
+    }
+
+    .carousel-slide {
+        flex-shrink: 0;
+        width: 100%;
+        height: 100%;
+        border: none; /* Remove iframe borders */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .carousel-slide img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain; /* Ensures the image fits within the slide */
+    }
+
+    .prev, .next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: rgba(0, 0, 0, 0.5);
+        color: white;
+        border: none;
+        padding: 10px;
+        cursor: pointer;
+        z-index: 10;
+    }
+
+    .prev {
+        left: 10px;
+    }
+
+    .next {
+        right: 10px;
+    }
+</style>
+
 ---
 
 <h2 style="text-align: center;">Artists For Gaza</h2>
@@ -510,71 +572,6 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
 </style>
 
 ----
-<h2 style="text-align: center;">Jake Chapman</h2>
-£400 - Paintings by Jake Chapman (3/3 available)
-<div class="carousel" id="carousel6">
-    <button class="prev" onclick="moveSlide('carousel6', -1)">❮</button>
-    <div class="carousel-container">
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/FCB16AB3-39B1-4A71-BEA4-71E99A88E059.JPG" alt="Slide 1"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/5224FCE7-D78F-46AB-BF13-43BFB9D58732.JPG" alt="Slide 2"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/D022AFB4-4CD1-47E5-8A3C-5DEFED43834F.JPG" alt="Slide 3"></div>
-        </div>
-    <button class="next" onclick="moveSlide('carousel6',1)">❯</button>
-</div>
-
-<style>
-    .carousel {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        margin: auto;
-        overflow: hidden;
-    }
-
-    .carousel-container {
-        display: flex;
-        transition: transform 0.5s ease-in-out;
-        width: 100%; /* 540px * 3 images */
-    }
-
-    .carousel-slide {
-        flex-shrink: 0;
-        width: 100%;
-        height: 100%;
-        border: none; /* Remove iframe borders */
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
-
-    .carousel-slide img {
-        max-width: 100%;
-        max-height: 100%;
-        object-fit: contain; /* Ensures the image fits within the slide */
-    }
-
-    .prev, .next {
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        background-color: rgba(0, 0, 0, 0.5);
-        color: white;
-        border: none;
-        padding: 10px;
-        cursor: pointer;
-        z-index: 10;
-    }
-
-    .prev {
-        left: 10px;
-    }
-
-    .next {
-        right: 10px;
-    }
-</style>
-
----
 
 <h2 style="text-align: center;">UCL Ahlul-Bayt Society Pictures</h2>
 £10 - Printed photograph from UCL Ahlul-Bayt Islamic society (15/16 available, slide 5 sold) 
