@@ -103,6 +103,85 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/5897e0_4e8dca2df8ee4a51891394489cdf0b09mv2-scaled.jpg"></div>
 
 ---
+
+<h2 style="text-align: center;">Autonomous Design Collective</h2>
+Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/B4D2323E-7F28-4B8C-9395-5C389737172A.JPG"></div>
+---
+<h2 style="text-align: center;">Louie Adams</h2>
+£30 - Free Palestine drawing by Louie Adams (1/1 available)
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/C42905AA-EEA1-4AF7-94C4-A685C67B3B1A 2.JPG"></div>
+
+---
+<h2 style="text-align: center;">Let's Talk Palestine</h2>
+£15 - Palestine sticker pack by Let's Talk Palestine (3/5 available)
+£15 - Revolution poster by Let's Talk Palestine (20/20 available)
+
+<div class="carousel" id="carousel7">
+    <button class="prev" onclick="moveSlide('carousel7', -1)">❮</button>
+    <div class="carousel-container">
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/9cd53b04-4133-4b32-8263-6ba75e2e5f2b.JPG" alt="Slide 1"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/25e4380a-809a-457c-b2b4-203760de9b83.JPG" alt="Slide 2"></div>
+        </div>
+    <button class="next" onclick="moveSlide('carousel7',1)">❯</button>
+</div>
+
+<style>
+    .carousel {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        margin: auto;
+        overflow: hidden;
+    }
+
+    .carousel-container {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+        width: 100%; /* 540px * 2 images */
+    }
+
+    .carousel-slide {
+        flex-shrink: 0;
+        width: 100%;
+        height: 100%;
+        border: none; /* Remove iframe borders */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .carousel-slide img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain; /* Ensures the image fits within the slide */
+    }
+
+    .prev, .next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: rgba(0, 0, 0, 0.5);
+        color: white;
+        border: none;
+        padding: 10px;
+        cursor: pointer;
+        z-index: 10;
+    }
+
+    .prev {
+        left: 10px;
+    }
+
+    .next {
+        right: 10px;
+    }
+</style>
+
+---
+
 <h2 style="text-align: center;">SkinDeep</h2>
 £30 - SkinDeep magazine "Anthology" (2/2 available)
 £25 - SkinDeep magazine "Is This The End" (2/2 available)
@@ -175,77 +254,6 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2764.JPG"></div>
 ---
-<h2 style="text-align: center;">Louie Adams</h2>
-£30 - Free Palestine drawing by Louie Adams (1/1 available)
-<div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/C42905AA-EEA1-4AF7-94C4-A685C67B3B1A 2.JPG"></div>
-
----
-<h2 style="text-align: center;">Let's Talk Palestine</h2>
-£15 - Palestine sticker pack by Let's Talk Palestine (3/5 available)
-£15 - Revolution poster by Let's Talk Palestine (20/20 available)
-
-<div class="carousel" id="carousel7">
-    <button class="prev" onclick="moveSlide('carousel7', -1)">❮</button>
-    <div class="carousel-container">
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/9cd53b04-4133-4b32-8263-6ba75e2e5f2b.JPG" alt="Slide 1"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/25e4380a-809a-457c-b2b4-203760de9b83.JPG" alt="Slide 2"></div>
-        </div>
-    <button class="next" onclick="moveSlide('carousel7',1)">❯</button>
-</div>
-
-<style>
-    .carousel {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        margin: auto;
-        overflow: hidden;
-    }
-
-    .carousel-container {
-        display: flex;
-        transition: transform 0.5s ease-in-out;
-        width: 100%; /* 540px * 2 images */
-    }
-
-    .carousel-slide {
-        flex-shrink: 0;
-        width: 100%;
-        height: 100%;
-        border: none; /* Remove iframe borders */
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
-
-    .carousel-slide img {
-        max-width: 100%;
-        max-height: 100%;
-        object-fit: contain; /* Ensures the image fits within the slide */
-    }
-
-    .prev, .next {
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        background-color: rgba(0, 0, 0, 0.5);
-        color: white;
-        border: none;
-        padding: 10px;
-        cursor: pointer;
-        z-index: 10;
-    }
-
-    .prev {
-        left: 10px;
-    }
-
-    .next {
-        right: 10px;
-    }
-</style>
----
 <h2 style="text-align: center;">Matthew Collings</h2>
 £400 - "Walls of the Frieze fair are dripping with blood" coloured pencil drawing by Matthew Collings (1/1 available)
 <div class="picture">
@@ -257,6 +265,7 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
 £18 - Poster "Ceasefire Now" A4 print by Ruan (SOLD)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2799.jpg"></div>
+
 ---
 <h2 style="text-align: center;">Badges/Magnets</h2>
 £5- Handmade palestine flag clay magnets (20/25 available)
@@ -347,12 +356,6 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
 £75 - "Respect Existence Except Resistance" woodcut + silkscreen (1/1 available)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2814.jpg"></div>
----
-
-<h2 style="text-align: center;">Autonomous Design Collective</h2>
-Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
-<div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/B4D2323E-7F28-4B8C-9395-5C389737172A.JPG"></div>
 ---
 
 <h2 style="text-align: center;">Artists For Gaza</h2>
