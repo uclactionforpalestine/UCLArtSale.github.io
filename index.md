@@ -277,7 +277,9 @@ See <a href="https://www.maqam.uk/books/p/huna">Huna</a>
 
 <h2 style="text-align: center;">SkinDeep</h2>
 £30 - SkinDeep magazine "Anthology" (2/2 available)
+
 £25 - SkinDeep magazine "Is This The End" (2/2 available)
+
 £25 - SkinDeep magazine "Play" (SOLD)
 
 See <a href="https://skindeepmag.com/products">Skin Deep</a>
