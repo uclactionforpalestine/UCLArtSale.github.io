@@ -18,8 +18,17 @@ The artworks in this collection have been generously donated to this fundraising
 
 ---
 
+<h2 style="text-align: center;">Jill Gibbon</h2>
+£18 - Jill Gibbons book "Gifts from the Arms Trade" (23/28 available)
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/F7232A20-A6F3-440B-A918-19B46AD6CDE8.JPG"></div>
+
+---
+
 <h2 style="text-align: center;">UCL Ahlul-Bayt Society Pictures</h2>
-£10 - Printed photograph from UCL Ahlul-Bayt Islamic society (15/16 available) 
+£10 - Printed photograph from UCL Ahlul-Bayt Islamic society (15/16 available, slide 5 sold) 
+
+
 <div class="carousel" id="carousel1">
     <button class="prev" onclick="moveSlide('carousel1', -1)">❮</button>
     <div class="carousel-container">
@@ -115,6 +124,7 @@ The artworks in this collection have been generously donated to this fundraising
 
 <h2 style="text-align: center;">Spelling Mistakes Cost Lives</h2>
 £100 - Signed limited edition print of "Occupation" + Stickers by Spelling Mistakes Cost Lives (1/2 available)
+
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/5897e0_4e8dca2df8ee4a51891394489cdf0b09mv2-scaled.jpg"></div>
 
@@ -209,6 +219,7 @@ The artworks in this collection have been generously donated to this fundraising
 
 <h2 style="text-align: center;">Maqam Books</h2>
 £18 - Signed book copy of “Huna” by Abdelrahman Elgendy donated by Maqam Books (SOLD)
+
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-10-29 at 10.43.20.png"></div>
 
@@ -241,23 +252,25 @@ The artworks in this collection have been generously donated to this fundraising
 ---
 
 <h2 style="text-align: center;">Autonomous Design Collective</h2>
-
+Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/B4D2323E-7F28-4B8C-9395-5C389737172A.JPG"></div>
 ---
 
 <h2 style="text-align: center;">Artists For Gaza</h2>
+£600 - Artists For Gaza Poster signed by Paul Weller, Paul Simonon, and Kevin Rowland (1/1 available)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/38A0E649-8038-4CB1-A841-178F64022FB7.JPG"></div>
 ---
 
 <h2 style="text-align: center;">Artists For Gaza - Chris Sullivan</h2>
+£400 -  Painting of Conga Player in A2 by Chris Sullivan, mixed media on card framed to 25 x 18 inches (1/1 available)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/F035E4C2-B4EE-48D8-83DA-B3C776DCFB53.JPG"></div>
 ---
 
 <h2 style="text-align: center;">Artists For Gaza - James White</h2>
-
+£400 - James White "Untitled 49", acrylic gesso and archival pigment print 21cm x 28cm (1/1 available)
 <div class="carousel" id="carousel3">
     <button class="prev" onclick="moveSlide('carousel3', -1)">❮</button>
     <div class="carousel-container">
@@ -322,13 +335,16 @@ The artworks in this collection have been generously donated to this fundraising
 
 ---
 <h2 style="text-align: center;">Tatreez Collective</h2>
-
+£35 - Tahriri Embroidery Kit from Tatreez Collective (SOLD)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Palestinian+Embroidery+Kit+Flat+Lay.png"></div>
 
 ---
 <h2 style="text-align: center;">Ayesha</h2>
-
+£15 - "ACAB - All Cats Are Beautiful" A5 poster by Ayeshah (SOLD)
+£15 - "Someone will remember us, even in another Time" A5 poster by Ayeshah (SOLD)
+£15 - "One must imagine Sisyphus happy " A5 poster by Ayeshah (1/1 available)
+£15 - "Sheela Na Gig " A5 poster by Ayeshah (1/1 available)
 <div class="carousel" id="carousel4">
     <button class="prev" onclick="moveSlide('carousel4', -1)">❮</button>
     <div class="carousel-container">
@@ -394,7 +410,8 @@ The artworks in this collection have been generously donated to this fundraising
 
 ---
 <h2 style="text-align: center;">Badges/Magnets</h2>
-
+£5- Handmade palestine flag clay magnets (20/25 available)
+£5 - Handmade badges (choose from watermelon, dove, Palestine flag) (10/20 available)
 <div class="carousel" id="carousel5">
     <button class="prev" onclick="moveSlide('carousel5', -1)">❮</button>
     <div class="carousel-container">
@@ -459,7 +476,7 @@ The artworks in this collection have been generously donated to this fundraising
 
 ----
 <h2 style="text-align: center;">Jake Chapman</h2>
-
+£400 - Paintings by Jake Chapman (3/3 available)
 <div class="carousel" id="carousel6">
     <button class="prev" onclick="moveSlide('carousel6', -1)">❮</button>
     <div class="carousel-container">
@@ -524,7 +541,8 @@ The artworks in this collection have been generously donated to this fundraising
 
 ---
 <h2 style="text-align: center;">Let's Talk Palestine</h2>
-
+£15 - Palestine sticker pack by Let's Talk Palestine (3/5 available)
+£15 - Revolution poster by Let's Talk Palestine (20/20 available)
 
 <div class="carousel" id="carousel7">
     <button class="prev" onclick="moveSlide('carousel7', -1)">❮</button>
