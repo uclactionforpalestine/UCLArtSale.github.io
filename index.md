@@ -112,75 +112,6 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
 
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-10-29 at 10.43.20.png"></div>
-
----
-
-<h2 style="text-align: center;">SkinDeep</h2>
-£30 - SkinDeep magazine "Anthology" (2/2 available)
-£25 - SkinDeep magazine "Is This The End" (2/2 available)
-£25 - SkinDeep magazine "Play" (SOLD)
-<div class="carousel" id="carousel2">
-    <button class="prev" onclick="moveSlide('carousel2', -1)">❮</button>
-    <div class="carousel-container">
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/2BDF8940-1ABB-421F-9A71-097AA4D44990.JPG" alt="Slide 1"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/1AC77A30-09DC-40F1-831E-91DA95500E73.JPG" alt="Slide 2"></div>
-        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/9F4D9FA2-39D5-43FB-83EA-5A5E479142C2.JPG" alt="Slide 3"></div>
-            </div>
-    <button class="next"  onclick="moveSlide('carousel2', 1)">❯</button>
-</div>
-
-<style>
-    .carousel {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        margin: auto;
-        overflow: hidden;
-    }
-
-    .carousel-container {
-        display: flex;
-        transition: transform 0.5s ease-in-out;
-        width: 100%; /* 540px * 3 images */
-    }
-
-    .carousel-slide {
-        flex-shrink: 0;
-        width: 100%;
-        height: 100%;
-        border: none; /* Remove iframe borders */
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
-
-    .carousel-slide img {
-        max-width: 100%;
-        max-height: 100%;
-        object-fit: contain; /* Ensures the image fits within the slide */
-    }
-
-    .prev, .next {
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        background-color: rgba(0, 0, 0, 0.5);
-        color: white;
-        border: none;
-        padding: 10px;
-        cursor: pointer;
-        z-index: 10;
-    }
-
-    .prev {
-        left: 10px;
-    }
-
-    .next {
-        right: 10px;
-    }
-</style>
-
 ---
 <h2 style="text-align: center;">Zeloot Illustrations</h2>
 £75 - "Respect Existence Except Resistance" woodcut + silkscreen (1/1 available)
@@ -335,18 +266,78 @@ Nelson Mandela, the beloved anti-apartheid activist and South Africa’s first B
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/MatthewCollings.png"></div>
 ---
+
+<h2 style="text-align: center;">SkinDeep</h2>
+£30 - SkinDeep magazine "Anthology" (2/2 available)
+£25 - SkinDeep magazine "Is This The End" (2/2 available)
+£25 - SkinDeep magazine "Play" (SOLD)
+<div class="carousel" id="carousel2">
+    <button class="prev" onclick="moveSlide('carousel2', -1)">❮</button>
+    <div class="carousel-container">
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/2BDF8940-1ABB-421F-9A71-097AA4D44990.JPG" alt="Slide 1"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/1AC77A30-09DC-40F1-831E-91DA95500E73.JPG" alt="Slide 2"></div>
+        <div class="carousel-slide"><img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/9F4D9FA2-39D5-43FB-83EA-5A5E479142C2.JPG" alt="Slide 3"></div>
+            </div>
+    <button class="next"  onclick="moveSlide('carousel2', 1)">❯</button>
+</div>
+
+<style>
+    .carousel {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        margin: auto;
+        overflow: hidden;
+    }
+
+    .carousel-container {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+        width: 100%; /* 540px * 3 images */
+    }
+
+    .carousel-slide {
+        flex-shrink: 0;
+        width: 100%;
+        height: 100%;
+        border: none; /* Remove iframe borders */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .carousel-slide img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain; /* Ensures the image fits within the slide */
+    }
+
+    .prev, .next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: rgba(0, 0, 0, 0.5);
+        color: white;
+        border: none;
+        padding: 10px;
+        cursor: pointer;
+        z-index: 10;
+    }
+
+    .prev {
+        left: 10px;
+    }
+
+    .next {
+        right: 10px;
+    }
+</style>
+---
 <h2 style="text-align: center;">Peckham Keffiyeh</h2>
 £20 - Peckham Keffiyeh banner "Stop Arming Israel"  (4/5 available)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/IMG_2764.JPG"></div>
 ---
-
-<h2 style="text-align: center;">Hamja Ahsan</h2>
-£30 - Riso print poster 'Sinéad O'Connor' by Hamja Ahsan (3/3 available)
-<div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-10-29 at 10.19.38.png"></div>
----
-
 <h2 style="text-align: center;">Autonomous Design Collective</h2>
 Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
 <div class="picture">
@@ -416,6 +407,11 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
     }
 </style>
 
+---
+<h2 style="text-align: center;">Hamja Ahsan</h2>
+£30 - Riso print poster 'Sinéad O'Connor' by Hamja Ahsan (3/3 available)
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/Screenshot 2026-10-29 at 10.19.38.png"></div>
 ---
 
 <h2 style="text-align: center;">Artists For Gaza - Chris Sullivan</h2>
@@ -494,11 +490,6 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
 <div class="picture">
 <img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/38A0E649-8038-4CB1-A841-178F64022FB7.JPG"></div>
 ---
-<h2 style="text-align: center;">Julia Maddison</h2>
-£50 - "The Captive" monotype on paper 42cm x 30cm by Julia Maddison (SOLD)
-<div class="picture">
-<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/44CBCBBB-F64C-4B0F-8D88-B01D4225293D (1).JPG"></div>
----
 <h2 style="text-align: center;">Ayesha</h2>
 £15 - "ACAB - All Cats Are Beautiful" A5 poster by Ayeshah (SOLD)
 £15 - "Someone will remember us, even in another Time" A5 poster by Ayeshah (SOLD)
@@ -568,6 +559,11 @@ Poster "Which Side Are You On" in A3 by Autonomous Design Group (SOLD)
 </style>
 
 ----
+<h2 style="text-align: center;">Julia Maddison</h2>
+£50 - "The Captive" monotype on paper 42cm x 30cm by Julia Maddison (SOLD)
+<div class="picture">
+<img src="http://uclactionforpalestine.github.io/UCLArtSale.github.io/document/44CBCBBB-F64C-4B0F-8D88-B01D4225293D (1).JPG"></div>
+---
 
 <h2 style="text-align: center;">UCL Ahlul-Bayt Society Pictures</h2>
 £10 - Printed photograph from UCL Ahlul-Bayt Islamic society (15/16 available, slide 5 sold) 
