@@ -9,7 +9,7 @@ UCL Action for Palestine launched this art sale as a mutual-aid initiative to su
 
 The artworks in this collection have been generously donated to support our fundraising efforts. If you have any questions or would like to contribute your own artwork, please contact uclactionforpalestine@gmail.com.
 
-<a href="https://docs.google.com/forms/d/e/1FAIpQLSf0xAtOJaL35gLt3cIi0G23wvKAYvMy73hZMamtb-6YGcBzmQ/viewform?usp=sharing&ouid=104524628522570406214"><p style="text-align:center">BUY ART HERE</a> 
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSf0xAtOJaL35gLt3cIi0G23wvKAYvMy73hZMamtb-6YGcBzmQ/viewform?usp=sharing&ouid=104524628522570406214"><p style="text-align:center">BUY ART HERE</p></a> 
 ---
 
 <h2 style="text-align: center;">Tarun</h2>
