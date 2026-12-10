@@ -5,7 +5,7 @@ layout: default
 <h1 style="text-align: center;">UCL Students in Gaza - Art Sale </h1>
 
 
-UCL Action for Palestine launched this art sale as a mutual-aid initiative to support more than five UCL students in Gaza in the 2026/2027 academic year. The students had received partial scholarships from UCL, and UCL students successfully helped them secure full funding and begin their studies. They were unable to bring anything with them when they evacuated Gaza, so we want to help cover their living expenses in London. All proceeds from this art sale will go toward covering these expenses.
+UCL Action for Palestine launched this art sale as a mutual-aid initiative to support UCL students from Gaza in the 2026/2027 academic year. More than 5 students who contacted UCL Action for Palestine over the summer received partial scholarships from UCL. With your help, we secured full funding for all the students, making their evacuation possible. We are now committed to supporting incoming and outgoing UCL students from Gaza with their post-arrival needs, including living expenses and graduate visa costs. All proceeds from this art sale will go towards covering these expenses.
 
 The artworks in this collection have been generously donated to support our fundraising efforts. If you have any questions or would like to contribute your own artwork, please contact uclactionforpalestine@gmail.com.
 
